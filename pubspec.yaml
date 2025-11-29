@@ -1,0 +1,20 @@
+name: universal_app
+description: "A utility to open app store links across platforms."
+version: 0.1.0
+homepage: https://github.com/Kanyade/universal-app
+repository: https://github.com/Kanyade/universal-app
+
+environment:
+  sdk: ^3.8.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  url_launcher: ^6.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
