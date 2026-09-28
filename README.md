@@ -34,12 +34,12 @@ There are also specific classes, `AppStoreApp`, `PlayStoreApp`, `HuaweiAppGaller
 
 | Parameter               | Description                                                                                                                                                                                                        |
 | ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| `appleAppId`            | The appId of the iOS application. |
-| `appleAppCountry`       | The country of the App Store the iOS application is in for the `fallbackFunction`. Defaults to `us`. |
-| `androidPackageName`    | The package name of the android application. For example com.example.app. |
-| `huaweiAppId`           | The appId of the Huawei application. Note that in order to use this on Android, you need to add the logic in `determineAndroidStore`. |
-| `windowsProductId`      | The productId of the Windows application. |
-| `determineAndroidStore` | Optional callback to determine the store to be used on Android. Must be specified in order to use the Huawei implementation or if you have custom use-cases. |
+| `appleAppId`            | The appId of the iOS application.                                                                                                                                                                                  |
+| `appleAppCountry`       | The country of the App Store the iOS application is in for the `fallbackFunction`. Defaults to `us`.                                                                                                               |
+| `androidPackageName`    | The package name of the android application. For example com.example.app.                                                                                                                                          |
+| `huaweiAppId`           | The appId of the Huawei application. Note that in order to use this on Android, you need to add the logic in `determineAndroidStore`.                                                                              |
+| `windowsProductId`      | The productId of the Windows application.                                                                                                                                                                          |
+| `determineAndroidStore` | Optional callback to determine the store to be used on Android. Must be specified in order to use the Huawei implementation or if you have custom use-cases.                                                       |
 | `fallbackFunction`      | The fallback in case the current platform does not have an app configured in `UniversalApp`. If it returns null it does not do anything. If a store class is returned the web link of that store will be launched. |
 
 ## Limitation
@@ -49,7 +49,7 @@ Even if `huaweiAppId` is present, you need to determine which store to use yours
 ## License
 
 ```
-Copyright 2025 Norbert Csörgő
+Copyright 2026 Norbert Csörgő
 
 Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
 
@@ -61,3 +61,12 @@ Redistribution and use in source and binary forms, with or without modification,
 
 THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS “AS IS” AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ```
+
+## Support
+
+If you found this package useful, consider supporting the creation of many more to come:
+
+- [Buy me a coffee](https://buymeacoffee.com/norbertcsorgo.me)
+- [Revolut](https://revolut.me/norber6psx)
+
+Check out more of my work at [norbertcsorgo.me](https://norbertcsorgo.me/), or try [dartmonitor.dev](https://dartmonitor.dev/) to keep your dependencies in check.
